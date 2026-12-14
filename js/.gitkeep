@@ -1,5 +1,5 @@
-document.addEventListener("DOMContentLoaded", function () {
 
+function initializeMobileMenu() {
     const menuToggle = document.getElementById("menu-toggle");
     const navigation = document.getElementById("main-navigation");
 
@@ -9,19 +9,22 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
     menuToggle.addEventListener("click", function () {
-
         const isOpen = navigation.classList.toggle("active");
 
         menuToggle.setAttribute("aria-expanded", String(isOpen));
-
         menuToggle.setAttribute(
             "aria-label",
             isOpen ? "Close navigation menu" : "Open navigation menu"
         );
-
     });
+}
 
-});
+if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initializeMobileMenu);
+} else {
+    initializeMobileMenu();
+}
+
 
 // Contact form handling with EmailJS
 
