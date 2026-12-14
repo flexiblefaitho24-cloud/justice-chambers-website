@@ -1,0 +1,908 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About Us | Justice Chambers</title>
+
+    <meta
+        name="description"
+        content="Learn about Justice Chambers, our approach to legal practice, and our commitment to professional legal services."
+    >
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .firm-history-section,
+        .purpose-section,
+        .values-section,
+        .motto-section {
+            padding: 80px 0;
+        }
+
+        .firm-history-section {
+            background: #f7f7f5;
+        }
+
+        .firm-history-content {
+            max-width: 850px;
+        }
+
+        .firm-history-content p,
+        .purpose-card p {
+            color: #5d6570;
+            line-height: 1.85;
+        }
+
+        .firm-history-date {
+            display: inline-block;
+            margin: 8px 0 18px;
+            color: #b89b5e;
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 1.15rem;
+            font-weight: 700;
+        }
+
+        .purpose-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 24px;
+            margin-top: 32px;
+        }
+
+        .purpose-card {
+            padding: 32px;
+            background: #fff;
+            border: 1px solid #e7e2d8;
+            border-top: 3px solid #b89b5e;
+            border-radius: 8px;
+            box-shadow: 0 8px 24px rgba(16, 28, 44, 0.05);
+        }
+
+        .purpose-card h3 {
+            margin: 0 0 14px;
+            color: #101c2c;
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 1.45rem;
+        }
+
+        .values-section {
+            background: #f7f7f5;
+        }
+
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 16px;
+            margin-top: 32px;
+        }
+
+        .value-item {
+            display: flex;
+            align-items: center;
+            min-height: 76px;
+            padding: 18px 20px;
+            background: #fff;
+            border: 1px solid #e8e3d9;
+            border-left: 3px solid #b89b5e;
+            border-radius: 6px;
+            color: #101c2c;
+            font-weight: 700;
+            line-height: 1.45;
+        }
+
+        .motto-section {
+            padding: 58px 0;
+            background: #101c2c;
+            text-align: center;
+        }
+
+        .motto-section .section-label {
+            color: #d2bd8a;
+        }
+
+        .motto-section h2 {
+            margin: 12px 0 0;
+            color: #fff;
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: clamp(1.7rem, 4vw, 2.6rem);
+            letter-spacing: 0.06em;
+        }
+
+        @media (max-width: 768px) {
+            .firm-history-section,
+            .purpose-section,
+            .values-section {
+                padding: 58px 0;
+            }
+
+            .purpose-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .values-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 12px;
+            }
+
+            .purpose-card {
+                padding: 25px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .values-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* COLOUR STYLING FOR HISTORY, VISION, MISSION, VALUES AND MOTTO */
+        .firm-history-section {
+            position: relative;
+            overflow: hidden;
+            padding: 82px 0;
+            background: #101c2c;
+        }
+
+        .firm-history-section::after {
+            content: "2013";
+            position: absolute;
+            right: 5%;
+            top: 50%;
+            transform: translateY(-50%);
+            color: rgba(210, 189, 138, 0.08);
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: clamp(6rem, 17vw, 13rem);
+            font-weight: 700;
+            line-height: 1;
+            pointer-events: none;
+        }
+
+        .firm-history-content {
+            position: relative;
+            z-index: 1;
+            max-width: 900px;
+            padding-left: 30px;
+            border-left: 3px solid #b89b5e;
+        }
+
+        .firm-history-section .section-label {
+            color: #d2bd8a;
+            letter-spacing: 0.16em;
+            font-weight: 700;
+        }
+
+        .firm-history-section h2 {
+            color: #fff;
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: clamp(2rem, 4vw, 3rem);
+            line-height: 1.2;
+        }
+
+        .firm-history-section h2 span {
+            color: #d2bd8a;
+        }
+
+        .firm-history-section p {
+            color: rgba(255, 255, 255, 0.82);
+            line-height: 1.9;
+        }
+
+        .firm-history-date {
+            display: inline-block;
+            margin: 10px 0 18px;
+            padding: 9px 16px;
+            border: 1px solid rgba(210, 189, 138, 0.55);
+            border-radius: 30px;
+            background: rgba(184, 155, 94, 0.13);
+            color: #e2cf9f;
+            font-family: Arial, sans-serif;
+            font-size: 0.9rem;
+            font-weight: 700;
+        }
+
+        .purpose-section {
+            padding: 82px 0;
+            background: #f5f3ee;
+        }
+
+        .purpose-section .section-label,
+        .values-section .section-label {
+            color: #9b7a3e;
+            letter-spacing: 0.15em;
+            font-weight: 700;
+        }
+
+        .purpose-section .section-heading h2,
+        .values-section .section-heading h2 {
+            color: #101c2c;
+            font-family: Georgia, "Times New Roman", serif;
+        }
+
+        .purpose-section .section-heading h2 span,
+        .values-section .section-heading h2 span {
+            color: #a98a4e;
+        }
+
+        .purpose-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 24px;
+            margin-top: 32px;
+        }
+
+        .purpose-card {
+            padding: 34px;
+            background: #fff;
+            border: 1px solid #e6dfd1;
+            border-top: 4px solid #b89b5e;
+            border-radius: 9px;
+            box-shadow: 0 12px 30px rgba(16, 28, 44, 0.07);
+        }
+
+        .purpose-card h3 {
+            margin: 0 0 16px;
+            color: #101c2c;
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 1.55rem;
+        }
+
+        .purpose-card p {
+            margin: 0;
+            color: #59616c;
+            line-height: 1.9;
+        }
+
+        .values-section {
+            padding: 82px 0;
+            background: #fff;
+        }
+
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 17px;
+            margin-top: 32px;
+        }
+
+        .value-item {
+            display: flex;
+            align-items: center;
+            min-height: 82px;
+            padding: 19px 20px;
+            background: #f7f5f0;
+            border: 1px solid #e9e2d5;
+            border-left: 4px solid #b89b5e;
+            border-radius: 7px;
+            color: #101c2c;
+            font-weight: 700;
+            line-height: 1.5;
+            box-shadow: 0 5px 16px rgba(16, 28, 44, 0.04);
+            transition: background 180ms ease, transform 180ms ease;
+        }
+
+        .value-item:hover {
+            background: #f0eadc;
+            transform: translateY(-3px);
+        }
+
+        .motto-section {
+            position: relative;
+            overflow: hidden;
+            padding: 62px 0;
+            background: #0a1422;
+            border-top: 1px solid rgba(210, 189, 138, 0.35);
+            border-bottom: 1px solid rgba(210, 189, 138, 0.35);
+            text-align: center;
+        }
+
+        .motto-section .section-label {
+            color: #d2bd8a;
+            letter-spacing: 0.2em;
+            font-weight: 700;
+        }
+
+        .motto-section h2 {
+            margin: 14px 0 0;
+            color: #fff;
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: clamp(1.45rem, 3.8vw, 2.7rem);
+            letter-spacing: 0.08em;
+        }
+
+        @media (max-width: 768px) {
+            .firm-history-section,
+            .purpose-section,
+            .values-section {
+                padding: 60px 0;
+            }
+
+            .firm-history-content {
+                padding-left: 20px;
+            }
+
+            .purpose-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .values-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 12px;
+            }
+
+            .purpose-card {
+                padding: 26px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .values-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .motto-section h2 {
+                letter-spacing: 0.035em;
+            }
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================================
+         HEADER
+    ========================================== -->
+
+    <header class="site-header">
+
+        <div class="container">
+
+            <a href="index.html" class="logo">
+                <span>JUSTICE</span>
+                <small>CHAMBERS</small>
+            </a>
+
+
+            <nav class="navbar" id="main-navigation">
+
+                <a href="index.html">
+                    Home
+                </a>
+
+                <a href="about.html" class="active">
+                    About
+                </a>
+
+                <a href="practice-areas.html">
+                    Practice Areas
+                </a>
+
+                <a href="team.html">
+                    Our Team
+                </a>
+
+                <a href="insights.html">
+                    Insights
+                </a>
+
+                <a href="contact.html">
+                    Contact
+                </a>
+
+            </nav>
+
+
+            <a href="contact.html" class="header-button">
+                Book a Consultation
+            </a>
+
+
+            <button
+                class="menu-toggle"
+                id="menu-toggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+            >
+                ☰
+            </button>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =========================================
+         PAGE HERO
+    ========================================== -->
+
+    <section class="page-hero">
+
+        <div class="container">
+
+            <p class="section-label">
+                ABOUT JUSTICE CHAMBERS
+            </p>
+
+            <h1>
+                Legal Practice Built on
+                <span>Trust & Integrity.</span>
+            </h1>
+
+            <p>
+                Professional legal counsel and practical solutions
+                for individuals, businesses, and organisations.
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================================
+         ABOUT INTRODUCTION
+    ========================================== -->
+
+    <section class="about-intro">
+
+        <div class="container about-intro-grid">
+
+            <div>
+
+                <p class="section-label">
+                    WHO WE ARE
+                </p>
+
+                <h2>
+                    A thoughtful approach to
+                    <span>legal practice.</span>
+                </h2>
+
+            </div>
+
+
+            <div>
+
+                <p>
+                    Justice Chambers is a client-focused law firm committed
+                    to providing professional, innovative, and result-oriented
+                    legal services. The firm offers comprehensive legal
+                    solutions in litigation, corporate and commercial law,
+                    legal advisory, dispute resolution, property law, and
+                    other areas of legal practice.
+                </p>
+
+                <p>
+                    Driven by integrity, excellence, professionalism, and an
+                    unwavering commitment to justice, Justice Chambers
+                    strives to protect clients' interests, uphold the rule
+                    of law, and deliver effective legal representation.
+                </p>
+
+                <p>
+                    The firm is dedicated to building lasting client
+                    relationships through diligence, strategic legal thinking,
+                    and the highest standards of professional ethics.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================================
+         OUR HISTORY
+    ========================================== -->
+
+    <section class="firm-history-section">
+        <div class="container firm-history-content">
+            <p class="section-label">OUR HISTORY</p>
+            <h2>
+                A Foundation of
+                <span>Service and Commitment.</span>
+            </h2>
+            <span class="firm-history-date">Established 21 March 2013</span>
+            <p>
+                Justice Chambers was incorporated with the Corporate Affairs
+                Commission on 21 March 2013. Since its incorporation, the firm
+                has served as a veritable platform through which legal services
+                are offered to clients at all strata of courts in Nigeria, up
+                to the Supreme Court.
+            </p>
+            <p>
+                The firm also employs Alternative Dispute Resolution options,
+                such as arbitration and negotiation, where applicable.
+            </p>
+        </div>
+    </section>
+
+
+    <!-- =========================================
+         VISION AND MISSION
+    ========================================== -->
+
+    <section class="purpose-section">
+        <div class="container">
+            <div class="section-heading">
+                <div>
+                    <p class="section-label">OUR PURPOSE</p>
+                    <h2>
+                        Our Vision &amp;
+                        <span>Mission</span>
+                    </h2>
+                </div>
+            </div>
+
+            <div class="purpose-grid">
+                <article class="purpose-card">
+                    <h3>Our Vision</h3>
+                    <p>
+                        To be a distinguished and respected law firm, renowned
+                        for excellence in legal practice, integrity in
+                        professional conduct, innovation in legal solutions,
+                        and an unwavering commitment to justice and the rule
+                        of law.
+                    </p>
+                </article>
+
+                <article class="purpose-card">
+                    <h3>Our Mission</h3>
+                    <p>
+                        To provide exceptional, innovative and result-oriented
+                        legal services through professional competence,
+                        strategic advocacy and ethical practice; to protect
+                        the rights and interests of our clients, promote access
+                        to justice, uphold the rule of law, and contribute
+                        meaningfully to the development of a just and
+                        equitable society.
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- =========================================
+         CORE VALUES
+    ========================================== -->
+
+    <section class="values-section">
+        <div class="container">
+            <div class="section-heading">
+                <div>
+                    <p class="section-label">WHAT GUIDES US</p>
+                    <h2>
+                        Our Core
+                        <span>Values</span>
+                    </h2>
+                </div>
+            </div>
+
+            <div class="values-grid">
+                <div class="value-item">Justice</div>
+                <div class="value-item">Integrity</div>
+                <div class="value-item">Professional Excellence</div>
+                <div class="value-item">Client Commitment</div>
+                <div class="value-item">Innovation and Strategic Thinking</div>
+                <div class="value-item">Knowledge and Continuous Development</div>
+                <div class="value-item">Teamwork</div>
+                <div class="value-item">Confidentiality</div>
+                <div class="value-item">Dynamism</div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- =========================================
+         FIRM MOTTO
+    ========================================== -->
+
+    <section class="motto-section">
+        <div class="container">
+            <p class="section-label">OUR MOTTO</p>
+            <h2>JUSTICE &bull; INTEGRITY &bull; EXCELLENCE</h2>
+        </div>
+    </section>
+
+
+    <!-- =========================================
+         OUR APPROACH
+    ========================================== -->
+
+    <section class="approach-section">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <p class="section-label">
+                        OUR APPROACH
+                    </p>
+
+                    <h2>
+                        How We
+                        <span>Work</span>
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="approach-grid">
+
+                <article class="approach-card">
+
+                    <span>01</span>
+
+                    <h3>
+                        Understand
+                    </h3>
+
+                    <p>
+                        We begin by understanding the facts,
+                        circumstances, and objectives surrounding
+                        each legal matter.
+                    </p>
+
+                </article>
+
+
+                <article class="approach-card">
+
+                    <span>02</span>
+
+                    <h3>
+                        Analyse
+                    </h3>
+
+                    <p>
+                        We carefully examine the relevant legal
+                        issues, documents, facts, and available
+                        options.
+                    </p>
+
+                </article>
+
+
+                <article class="approach-card">
+
+                    <span>03</span>
+
+                    <h3>
+                        Advise
+                    </h3>
+
+                    <p>
+                        We provide clear legal guidance designed
+                        to help clients understand their options
+                        and make informed decisions.
+                    </p>
+
+                </article>
+
+
+                <article class="approach-card">
+
+                    <span>04</span>
+
+                    <h3>
+                        Represent
+                    </h3>
+
+                    <p>
+                        Where representation is required, we pursue
+                        each matter with diligence, professionalism,
+                        and strategic focus.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================================
+         CTA
+    ========================================== -->
+
+    <section class="cta">
+
+        <div class="container">
+
+            <p class="section-label">
+                HAVE A LEGAL MATTER?
+            </p>
+
+            <h2>
+                Speak With Justice Chambers
+            </h2>
+
+            <p>
+                Contact our office to discuss your legal needs.
+            </p>
+
+            <a href="contact.html" class="btn btn-light">
+                Book a Consultation
+            </a>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================================
+         FOOTER
+    ========================================== -->
+
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <div class="footer-grid">
+
+
+                <div class="footer-brand">
+
+                    <a href="index.html" class="footer-logo">
+
+                        <span>JUSTICE</span>
+
+                        <small>CHAMBERS</small>
+
+                    </a>
+
+                    <p>
+                        Professional legal services and representation
+                        grounded in diligence, integrity, and practical
+                        legal solutions.
+                    </p>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h3>
+                        Quick Links
+                    </h3>
+
+                    <ul>
+
+                        <li>
+                            <a href="index.html">Home</a>
+                        </li>
+
+                        <li>
+                            <a href="about.html">About Us</a>
+                        </li>
+
+                        <li>
+                            <a href="practice-areas.html">
+                                Practice Areas
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="team.html">
+                                Our Team
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="insights.html">
+                                Insights
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h3>
+                        Practice Areas
+                    </h3>
+
+                    <ul>
+
+                        <li>
+                            <a href="practice-areas.html">
+                                Litigation
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="practice-areas.html">
+                                Corporate &amp; Commercial
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="practice-areas.html">
+                                Real Estate &amp; Property
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="practice-areas.html">
+                                Family Law
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+
+               
+<div class="footer-column footer-contact">
+
+    <h3>Visit Our Office</h3>
+
+    <p>
+        113 Edet Akpan Avenue,<br>
+        Uyo, Akwa Ibom State,<br>
+        Nigeria.
+    </p>
+
+    <p>
+        Phone:
+        <a href="tel:+2348131937282">
+            +234 813 193 7282
+        </a>
+    </p>
+
+    <a href="contact.html" class="footer-contact-link">
+        Request a Consultation →
+    </a>
+
+</div>
+
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <p>
+                    © 2026 Justice Chambers.
+                    All rights reserved.
+                </p>
+
+                <p>
+                    Justice • Integrity • Excellence
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
