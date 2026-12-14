@@ -796,6 +796,16 @@ img {
 
 }
 
+/* ---------- MOBILE MENU BUTTON ---------- */
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    border: none;
+    color: var(--navy);
+    font-size: 28px;
+    cursor: pointer;
+}
 
 /* ---------- MOBILE RESPONSIVE DESIGN ---------- */
 
@@ -916,16 +926,7 @@ img {
 }
 
 }
-/* ---------- MOBILE MENU BUTTON ---------- */
 
-.menu-toggle {
-    display: none;
-    background: transparent;
-    border: none;
-    color: var(--navy);
-    font-size: 28px;
-    cursor: pointer;
-}
 
 /* =========================================
    ABOUT PAGE
