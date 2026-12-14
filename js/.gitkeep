@@ -1,13 +1,25 @@
-const menuToggle = document.getElementById("menu-toggle");
-const navigation = document.getElementById("main-navigation");
+document.addEventListener("DOMContentLoaded", function () {
 
-menuToggle.addEventListener("click", function () {
+    const menuToggle = document.getElementById("menu-toggle");
+    const navigation = document.getElementById("main-navigation");
 
-    navigation.classList.toggle("active");
+    if (!menuToggle || !navigation) {
+        console.error("Mobile menu elements not found.");
+        return;
+    }
 
-    const isOpen = navigation.classList.contains("active");
+    menuToggle.addEventListener("click", function () {
 
-    menuToggle.setAttribute("aria-expanded", isOpen);
+        const isOpen = navigation.classList.toggle("active");
+
+        menuToggle.setAttribute("aria-expanded", String(isOpen));
+
+        menuToggle.setAttribute(
+            "aria-label",
+            isOpen ? "Close navigation menu" : "Open navigation menu"
+        );
+
+    });
 
 });
 
