@@ -77,31 +77,47 @@ img {
     gap: 25px;
 }
 
-/* ---------- LOGO ---------- */
+/* ---------- LOGO AND BRAND ---------- */
 
 .logo {
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
     flex-shrink: 0;
-    line-height: 1;
     color: var(--navy);
-    margin-right: auto;
     text-decoration: none;
 }
 
-.logo span {
-    font-size: 21px;
+.logo-mark {
+    width: 68px;
+    height: 68px;
+    object-fit: contain;
+    display: block;
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.logo-text span {
+    font-family: Georgia, serif;
+    font-size: 19px;
     font-weight: bold;
-    letter-spacing: 3px;
+    letter-spacing: 1.5px;
+    color: var(--navy);
+    white-space: nowrap;
 }
 
-.logo small {
+.logo-text small {
     color: var(--gold);
-    font-size: 10px;
-    letter-spacing: 5px;
-    margin-top: 6px;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    font-weight: 600;
+    white-space: nowrap;
 }
-
 /* ---------- NAVIGATION ---------- */
 
 .navbar {
