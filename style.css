@@ -144,6 +144,7 @@ img {
    HERO SECTION
 ========================================= */
 
+
 .hero {
     position: relative;
     min-height: 680px;
@@ -158,10 +159,30 @@ img {
     color: var(--white);
 }
 
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 380px;
+    height: 380px;
+    background-image: url("../images/justice-chambers-jc-logo.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    opacity: 0.13;
+    pointer-events: none;
+    z-index: 0;
+}
+
 .hero-content {
+    position: relative;
+    z-index: 1;
     max-width: 800px;
     padding: 100px 0;
 }
+
 
 .eyebrow {
     display: inline-block;
