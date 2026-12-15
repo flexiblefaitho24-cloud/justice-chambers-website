@@ -167,10 +167,7 @@ img {
     min-height: 680px;
     display: flex;
     align-items: center;
-    background:
-        linear-gradient(
-            rgba(10, 20, 34, 0.78),
-            rgba(10, 20, 34, 0.88)
+  background: #0a1422;
         ),
         url("../images/law-firm-hero.jpg") center/cover no-repeat;
     color: var(--white);
