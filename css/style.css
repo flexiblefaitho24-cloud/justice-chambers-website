@@ -144,7 +144,7 @@ img {
 
 .header-button {
     font-family: Arial, sans-serif;
-    background: var(--navy);
+    background: var(--darknavy);
     color: var(--white);
     padding: 13px 20px;
     font-size: 13px;
