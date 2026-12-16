@@ -2612,3 +2612,40 @@ img {
     outline-offset: 3px;
 }
 
+
+
+/* MOBILE HERO ADJUSTMENTS */
+@media (max-width: 768px) {
+
+    .hero {
+        min-height: 620px;
+        background-position: 60% center;
+        background-size: cover;
+    }
+
+    .hero-content {
+        width: 100%;
+        padding: 80px 20px;
+    }
+
+    .hero h1 {
+        font-size: clamp(34px, 9vw, 46px);
+        line-height: 1.15;
+        margin-bottom: 20px;
+    }
+
+    .hero-description {
+        font-size: 15px;
+        line-height: 1.7;
+        margin-bottom: 25px;
+    }
+
+    .hero-buttons {
+        gap: 12px;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+        text-align: center;
+    }
+}
