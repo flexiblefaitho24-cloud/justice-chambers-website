@@ -2614,45 +2614,42 @@ img {
 
 
 
+
 /* MOBILE HERO ADJUSTMENTS */
 @media (max-width: 768px) {
 
     .hero {
-        min-height: 760px;
+        min-height: 950px;
         align-items: stretch;
-        background-image:
+        background:
             linear-gradient(
-                to right,
-                rgba(25, 48, 73, 0.90) 0%,
-                rgba(25, 48, 73, 0.70) 55%,
-                rgba(25, 48, 73, 0.12) 100%
+                rgba(25, 48, 73, 0.65),
+                rgba(25, 48, 73, 0.65)
             ),
-            url("../images/justice-chambers-at-dusk.jpg.png");
-        background-position: 62% center;
-        background-size: cover;
+            url("../images/justice-chambers-at-dusk.jpg.png") center/cover no-repeat;
     }
 
     .hero-content {
         width: 100%;
-        min-height: 760px;
+        min-height: 950px;
         display: flex;
         flex-direction: column;
         align-items: flex-start;
-        padding: 55px 20px 35px;
+        padding: 350px 20px 35px;
     }
 
     .hero h1 {
-        max-width: 75%;
+        max-width: 100%;
         font-size: clamp(32px, 8vw, 42px);
         line-height: 1.15;
-        margin-bottom: 20px;
+        margin-bottom: 18px;
     }
 
     .hero-description {
-        max-width: 75%;
+        max-width: 100%;
         font-size: 15px;
-        line-height: 1.7;
-        margin-bottom: 25px;
+        line-height: 1.6;
+        margin-bottom: 20px;
     }
 
     .hero-buttons {
@@ -2670,3 +2667,4 @@ img {
         text-align: center;
     }
 }
+
