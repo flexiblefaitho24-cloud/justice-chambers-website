@@ -2649,7 +2649,9 @@ img {
     }
 
     .hero-buttons .btn {
-        width: 100%;
-        text-align: center;
-    }
+    width: auto;
+    min-width: 220px;
+    padding: 0 22px;
+    text-align: center;
+}
 }
