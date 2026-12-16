@@ -2778,9 +2778,16 @@ img {
         padding: 65px 0;
     }
 
-    .home-team-heading h2 {
-        font-size: 32px;
-    }
+   .home-team-heading h2 {
+    font-size: 30px;
+    line-height: 1.25;
+}
+
+.home-team-heading > p:last-child {
+    font-size: 15px;
+    line-height: 1.7;
+    text-align: center;
+}
 
     .home-team-grid {
         grid-template-columns: 1fr;
