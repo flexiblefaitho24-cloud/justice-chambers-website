@@ -2789,14 +2789,23 @@ img {
     text-align: center;
 }
 
-    .home-team-grid {
-        grid-template-columns: 1fr;
-        max-width: 420px;
-        gap: 25px;
-    }
+   .home-team-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 100%;
+    gap: 15px;
+}
 
-    .home-team-card img {
-        height: 320px;
-    }
+.home-team-card img {
+    height: 210px;
+}
+
+.home-team-info {
+    padding: 15px 8px;
+}
+
+.home-team-info h3 {
+    font-size: 16px;
+    line-height: 1.4;
+}
 }
 
