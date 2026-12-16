@@ -282,10 +282,10 @@ img {
 
 .introduction-content h2 {
     max-width: 650px;
-    margin-bottom: 12px;
+    margin-bottom: 25px;
     font-family: Georgia, "Times New Roman", serif;
     font-size: 48px;
-    line-height: 1.6;
+    line-height: 1.0;
     font-weight: 500;
     color: var(--navy);
 }
