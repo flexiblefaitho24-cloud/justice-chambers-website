@@ -2615,56 +2615,26 @@ img {
 
 
 
-/* MOBILE HERO ADJUSTMENTS */
+/* MOBILE HERO TEXT ADJUSTMENTS */
 @media (max-width: 768px) {
-
-    .hero {
-        min-height: 950px;
-        align-items: stretch;
-        background:
-            linear-gradient(
-                rgba(25, 48, 73, 0.65),
-                rgba(25, 48, 73, 0.65)
-            ),
-            url("../images/justice-chambers-at-dusk.jpg.png") center/cover no-repeat;
-    }
 
     .hero-content {
         width: 100%;
-        min-height: 950px;
-        display: flex;
-        flex-direction: column;
-        align-items: flex-start;
-        padding: 350px 20px 35px;
+        padding: 70px 20px;
     }
 
     .hero h1 {
         max-width: 100%;
-        font-size: clamp(32px, 8vw, 42px);
+        font-size: 36px;
         line-height: 1.15;
-        margin-bottom: 18px;
+        margin-bottom: 20px;
     }
 
     .hero-description {
         max-width: 100%;
         font-size: 15px;
-        line-height: 1.6;
-        margin-bottom: 20px;
+        line-height: 1.7;
+        margin-bottom: 25px;
     }
 
-    .hero-buttons {
-        margin-top: auto;
-        display: flex;
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 12px;
-        width: 100%;
-    }
-
-    .hero-buttons .btn {
-        width: auto;
-        min-width: 220px;
-        text-align: center;
-    }
 }
-
