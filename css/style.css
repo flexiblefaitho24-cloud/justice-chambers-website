@@ -2668,11 +2668,37 @@ img {
 }
 
 .home-team-heading {
-    max-width: 700px;
-    margin: 0 auto 45px;
+    max-width: 760px;
+    margin: 0 auto 50px;
+    padding: 0 20px;
     text-align: center;
 }
 
+.home-team-heading .section-label {
+    color: #9a7b45;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 16px;
+}
+
+.home-team-heading h2 {
+    margin-bottom: 18px;
+    color: #0a1422;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 42px;
+    line-height: 1.2;
+    font-weight: 600;
+}
+
+.home-team-heading > p:last-child {
+    max-width: 620px;
+    margin: 0 auto;
+    color: #344256;
+    font-size: 16px;
+    line-height: 1.8;
+    text-align: center;
+}
 .home-team-heading h2 {
     margin-bottom: 15px;
     color: #0a1422;
