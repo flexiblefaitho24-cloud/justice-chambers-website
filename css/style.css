@@ -2817,14 +2817,14 @@ img {
     font-size: 17px;
     line-height: 1.35;
 }
-}
-}
+
+
 /* MOBILE ABOUT US SECTION */
 @media (max-width: 768px) {
 
-    .introduction {
-        padding: 55px 0;
-    }
+   .introduction {
+    padding: 35px 0 45px;
+}
 
     .introduction-grid {
         grid-template-columns: 1fr;
