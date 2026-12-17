@@ -2998,3 +2998,21 @@ img {
 }
 
 
+
+/* HOMEPAGE ABOUT US - MOBILE HEADING FIX */
+@media (max-width: 768px) {
+
+    .introduction-content h3 {
+        font-size: 32px;
+        line-height: 1.2;
+        font-weight: 600;
+        letter-spacing: -0.5px;
+        margin-bottom: 18px;
+    }
+
+    .introduction-content h3 span {
+        display: block;
+    }
+}
+
+
