@@ -2812,4 +2812,45 @@ img {
 }
 }
 }
+/* MOBILE ABOUT US SECTION */
+@media (max-width: 768px) {
+
+    .introduction {
+        padding: 55px 0;
+    }
+
+    .introduction-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .introduction-content h2 {
+        font-size: 32px;
+        line-height: 1.15;
+        margin-bottom: 18px;
+    }
+
+    .introduction-content p:not(.section-label) {
+        font-size: 15px;
+        line-height: 1.7;
+        margin-bottom: 16px;
+    }
+
+    .introduction-highlight {
+        gap: 15px;
+    }
+
+    .highlight-box {
+        padding: 25px 20px;
+    }
+
+    .highlight-box h3 {
+        font-size: 21px;
+    }
+
+    .highlight-box p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+}
 
