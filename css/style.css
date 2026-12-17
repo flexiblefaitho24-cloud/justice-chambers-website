@@ -712,6 +712,13 @@ img {
     color: #e0cda7;
 }
 
+.why-us-content {
+    max-width: 760px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+
 .why-us-content h2 {
     margin-bottom: 20px;
     font-family: Georgia, "Times New Roman", serif;
