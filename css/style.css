@@ -703,9 +703,8 @@ img {
 }
 
 .why-us-grid {
-    display: grid;
-    grid-template-columns: 0.9fr 1.1fr;
-    gap: 90px;
+    display: flex;
+    justify-content: center;
     align-items: center;
 }
 
