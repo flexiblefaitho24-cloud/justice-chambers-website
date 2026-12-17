@@ -280,21 +280,22 @@ img {
 }
 }
 
-.introduction-content h2 {
+.introduction-content h3 {
     max-width: 650px;
     margin-bottom: 25px;
     font-family: Georgia, "Times New Roman", serif;
-    font-size: 48px;
-    line-height: 1.0;
-    font-weight: 500;
-    color: var(--navy);
+    font-size: 46px;
+    line-height: 1.15;
+    font-weight: 600;
+    color: #0a1422;
+    letter-spacing: -0.8px;
 }
 
-.introduction-content h2 span {
+.introduction-content h3 span {
     display: block;
-    color: var(--gold);
+    color: #a8874d;
+    font-style: italic;
 }
-
 .introduction-content p:not(.section-label) {
     max-width: 650px;
     margin-bottom: 20px;
@@ -910,7 +911,7 @@ img {
     gap: 50px;
 }
 
-.introduction-content h2 {
+.introduction-content h3 {
     font-size: 40px;
 }
 .why-us {
@@ -2824,17 +2825,14 @@ img {
         gap: 35px;
     }
 
-    .introduction-content h2 {
-        font-size: 32px;
-        line-height: 1.15;
-        margin-bottom: 18px;
-    }
+   .introduction-content h3 {
+    font-size: 32px;
+    line-height: 1.15;
+    margin-bottom: 18px;
+}
 
-    .introduction-content p:not(.section-label) {
-        font-size: 15px;
-        line-height: 1.7;
-        margin-bottom: 16px;
-    }
+   
+   
 
     .introduction-highlight {
         gap: 15px;
