@@ -3022,3 +3022,46 @@ img {
 }
 
 
+/* WHY JUSTICE CHAMBERS - MOBILE REFINEMENT */
+
+@media (max-width: 768px) {
+
+    .why-us {
+        padding: 55px 0;
+    }
+
+    .why-us-content {
+        max-width: 100%;
+        padding: 0 8px;
+    }
+
+    .why-us-content .section-label {
+        font-size: 14px;
+        letter-spacing: 1.5px;
+        line-height: 1.6;
+        margin-bottom: 20px;
+    }
+
+    .why-us-content h2 {
+        font-size: 34px;
+        line-height: 1.2;
+        margin-bottom: 22px;
+    }
+
+    .why-us-content h2 span {
+        display: block;
+    }
+
+    .why-us-content p:not(.section-label) {
+        font-size: 15px;
+        line-height: 1.7;
+        margin-bottom: 18px;
+    }
+
+    .why-us-content .btn {
+        margin-top: 8px;
+        padding: 16px 22px;
+        font-size: 15px;
+    }
+
+}
