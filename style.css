@@ -2705,13 +2705,20 @@ img {
 }
 
 @media (max-width: 400px) {
-    .practice-card img
+
+    .practice-section .practice-card {
         height: 190px;
         min-height: 190px;
+    }
+
+    .practice-section .practice-card img {
+        height: 100% !important;
+        width: 100% !important;
+        object-fit: cover !important;
     }
 
     .practice-section .practice-card-overlay h3 {
         font-size: 15px;
     }
-}
 
+}
