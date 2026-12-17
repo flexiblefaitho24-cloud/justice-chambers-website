@@ -697,9 +697,9 @@ img {
 ========================================= */
 
 .why-us {
-    padding: 115px 0;
-    background: var(--navy);
-    color: var(--white);
+    padding: 75px 0;
+    background: #1C3553;
+    color: #ffffff;
 }
 
 .why-us-grid {
@@ -729,7 +729,7 @@ img {
 .why-us-content p:not(.section-label) {
     max-width: 550px;
     margin-bottom: 20px;
-    color: #d8dee5;
+    color: #eef1f5;
     font-size: 15px;
     line-height: 1.8;
 }
