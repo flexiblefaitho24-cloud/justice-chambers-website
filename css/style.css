@@ -710,7 +710,7 @@ img {
 }
 
 .why-us-content .section-label {
-    color: var(--light-gold);
+    color: #e0cda7;
 }
 
 .why-us-content h2 {
@@ -723,7 +723,7 @@ img {
 
 .why-us-content h2 span {
     display: block;
-    color: var(--light-gold);
+    color: #d8c49b;
 }
 
 .why-us-content p:not(.section-label) {
