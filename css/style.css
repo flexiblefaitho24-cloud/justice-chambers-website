@@ -2506,9 +2506,11 @@ img {
         max-width: 330px;
     }
 
-    .profile-heading h1 {
-        font-size: 55px;
-    }
+   .profile-heading h1 {
+    font-size: 40px;
+    line-height: 1.15;
+    margin-bottom: 18px;
+}
 
     .profile-heading > p:last-child {
         font-size: 15px;
