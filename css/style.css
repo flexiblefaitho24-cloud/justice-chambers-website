@@ -614,17 +614,18 @@ img {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    width: 75px;
-    height: 75px;
-    padding: 5px;
+    width: 60px;
+    height: 60px;
+    padding: 3px;
     margin: 0;
+    box-sizing: border-box;
     background: #ffffff;
     border-radius: 4px;
 }
 
 .footer-logo img {
-    width: 65px;
-    height: 65px;
+    width: 54px;
+    height: 54px;
     display: block;
     object-fit: contain;
 }
