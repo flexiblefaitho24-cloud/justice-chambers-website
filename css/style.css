@@ -7,7 +7,8 @@
 /* ---------- RESET ---------- */
 
 * {
-    margin: 0;
+    margin: 0;footer
+   
     padding: 0;
     box-sizing: border-box;
 }
@@ -610,8 +611,15 @@ img {
 }
 
 .footer-logo {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 75px;
+    height: 75px;
+    padding: 5px;
     margin: 0;
+    background: #ffffff;
+    border-radius: 4px;
 }
 
 .footer-logo img {
