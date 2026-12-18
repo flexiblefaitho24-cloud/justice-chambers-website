@@ -3096,3 +3096,97 @@ img {
     }
 
 }
+
+
+
+
+   
+/* =========================================
+   EKEMINI UDIM PROFILE DETAILS
+========================================= */
+
+.profile-details-section {
+    padding: 85px 0;
+    background: #ffffff;
+}
+
+.profile-details-header {
+    margin-bottom: 45px;
+    text-align: center;
+}
+
+.profile-details-header .section-label {
+    color: #b89b5e;
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.profile-details-header h2 {
+    margin-top: 12px;
+    color: #101c2c;
+    font-family: Georgia, serif;
+    font-size: clamp(30px, 4vw, 42px);
+    font-weight: 500;
+}
+
+.profile-details-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 65px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.profile-details-column h3 {
+    margin-bottom: 22px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #d2bd8a;
+    color: #101c2c;
+    font-family: Georgia, serif;
+    font-size: 23px;
+    font-weight: 500;
+}
+
+.profile-details-column ul,
+.profile-details-column ol {
+    padding-left: 22px;
+    margin: 0;
+}
+
+.profile-details-column li {
+    padding-left: 5px;
+    margin-bottom: 16px;
+    color: #46515e;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.profile-details-column li::marker {
+    color: #b89b5e;
+}
+
+.profile-details-column em {
+    color: #101c2c;
+}
+
+@media (max-width: 768px) {
+    .profile-details-section {
+        padding: 60px 0;
+    }
+
+    .profile-details-header {
+        margin-bottom: 35px;
+    }
+
+    .profile-details-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .profile-details-column h3 {
+        font-size: 21px;
+    }
+}
+
