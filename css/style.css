@@ -1835,8 +1835,9 @@ img {
     color: var(--light-gold);
 }
 
-.profile-heading > p:last-child {
+.profile-heading > p:not(.section-label) {
     max-width: 650px;
+    margin-bottom: 20px;
     color: #d8dee5;
     font-family: Arial, sans-serif;
     font-size: 17px;
