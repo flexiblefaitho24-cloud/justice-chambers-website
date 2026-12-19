@@ -3189,4 +3189,11 @@ img {
         font-size: 21px;
     }
 }
+   @media (min-width: 769px) {
+    .profile-details-section .profile-details-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        width: 100%;
+    }
+}
 
