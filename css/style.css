@@ -2103,12 +2103,12 @@ img {
 @media (max-width: 650px) {
 
     .profile-hero {
-        padding: 70px 0;
+        padding: 45px 0;
     }
 
     .profile-hero-grid {
         grid-template-columns: 1fr;
-        gap: 40px;
+        gap: 28px;
     }
 
     .profile-photo {
